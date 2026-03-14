@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "python-executor": {
+        "type": "stdio",
+        "command": "/ABSOLUTE/PATH/TO/python-executor-mcp/.venv/bin/python",
+        "args": ["/ABSOLUTE/PATH/TO/python-executor-mcp/server.py"]
+      }
+    }
+  }
+}
